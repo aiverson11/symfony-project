@@ -4,3 +4,9 @@
     <input type="text" name="name" placeholder="Enter name">
     <button type="submit">Save</button>
 </form>
+
+<ul>
+{% for user in users %}
+    <li>{{user.name}}</li>
+{% endfor %}
+</ul>
